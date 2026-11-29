@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Методичка для ведущего - «Своими глазами»</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #141414; background: #e9e3d8; font: 16px/1.4 system-ui, sans-serif; }
+    main { max-width: 850px; margin: 24px auto; }
+    .sheet { background: #fff; padding: 34px 42px; margin: 0 12px 20px; box-shadow: 0 3px 14px #0002; }
+    .eyebrow { display: inline-block; padding: 5px 9px; background: #ffd93d; font-weight: 800; font-size: 12px; letter-spacing: .06em; }
+    h1 { font-size: 28px; line-height: 1.1; margin: 12px 0 8px; }
+    h2 { font-size: 19px; line-height: 1.2; margin: 18px 0 6px; }
+    p { margin: 7px 0; }
+    ol, ul { margin: 6px 0; padding-left: 23px; }
+    li { margin: 4px 0; }
+    .note { border-left: 4px solid #2459d8; padding: 6px 10px; background: #f2f5fd; }
+    .print-controls { display: flex; gap: 12px; flex-wrap: wrap; padding: 0 12px; margin-bottom: 14px; }
+    button, .print-controls a { font: inherit; color: #141414; background: #ffd93d; border: 2px solid #141414; padding: 10px 14px; text-decoration: none; cursor: pointer; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #2459d8; outline-offset: 3px; }
+    @media (max-width: 550px) { .sheet { padding: 24px 20px; } }
+    @page { size: A4; margin: 14mm; }
+    @media print {
+      body { background: #fff; font-size: 12pt; line-height: 1.35; }
+      main { max-width: none; margin: 0; }
+      .sheet { box-shadow: none; margin: 0; padding: 0; break-after: page; }
+      .sheet:last-child { break-after: auto; }
+      .print-controls { display: none; }
+      h1 { font-size: 19pt; margin: 7pt 0 5pt; }
+      h2 { font-size: 13pt; margin: 11pt 0 4pt; break-after: avoid; }
+      p, li { margin: 3pt 0; }
+      .note { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="print-controls" aria-label="Материалы занятия">
+    <button type="button" onclick="window.print()">Печать методички</button>
+    <a href="test-before.html">Тест до игры</a>
+    <a href="test-after.html">Тест после игры</a>
+  </nav>
+  <section class="sheet">
+    <span class="eyebrow">МЕТОДИЧКА ДЛЯ ВЕДУЩЕГО · 1 / 2</span>
+    <h1>«Своими глазами»</h1>
+    <p>Занятие на 45 минут о трех ролях: избиратель, волонтер и наблюдатель. Класс обсуждает решения героев и учится проверять информацию.</p>
+    <h2>Подготовка</h2>
+    <ul>
+      <li>Откройте игру с компьютера или флешки и проверьте изображение на проекторе. Интернет для игры не нужен.</li>
+      <li>Откройте или распечатайте тесты «до» и «после». В каждом восемь вопросов; фамилии не требуются.</li>
+      <li>Выберите на главном экране режим «Урок», затем одну или две главы на карте. Личное сохранение игрока не изменится.</li>
+    </ul>
+    <h2>План занятия</h2>
+    <ol>
+      <li><b>5 минут.</b> Представьте тему и предложите тест «до»: на бумаге или поднятием рук.</li>
+      <li><b>25 минут.</b> Пройдите одну или две главы. Перед выбором прочитайте варианты и запустите таймер на 20 секунд. Класс голосует, ведущий нажимает вариант большинства.</li>
+      <li><b>10 минут.</b> Обсудите решения героев и вопросы на следующей странице. Попросите объяснить не только ответ, но и ход мысли.</li>
+      <li><b>5 минут.</b> Проведите тест «после» и покажите паспорт класса. При желании соберите короткую обратную связь.</li>
+    </ol>
+    <p class="note">Участие в голосовании добровольное. Не спрашивайте учеников, за кого они или их родственники голосуют.</p>
+  </section>
+  <section class="sheet">
+    <span class="eyebrow">МЕТОДИЧКА ДЛЯ ВЕДУЩЕГО · 2 / 2</span>
+    <h2>Как вести обсуждение</h2>
+    <p>Дайте время подумать. Если мнения разделились, попросите сторонников разных вариантов объяснить решение. После ключевой сцены откройте вопрос класса и ответ кнопкой «Показать ответ».</p>
+    <ul>
+      <li><b>Избиратель.</b> Почему каждый решает участвовать сам? Как можно защитить тайну своего выбора?</li>
+      <li><b>Волонтер.</b> Почему сначала стоит спросить, какая помощь нужна? Когда лучше обратиться к комиссии?</li>
+      <li><b>Наблюдатель.</b> Как отличить слух от проверенного факта? Почему важно сначала выяснить обстоятельства?</li>
+      <li><b>Подсчет.</b> Кто раскладывает бюллетени, а кто наблюдает? Почему сомнительный случай обсуждают открыто?</li>
+    </ul>
+    <h2>Мини-игры и итог</h2>
+    <p>В «Сумке» класс выбирает предметы; в «Бюллетене» ставит отметку. В «Потоке» обсуждает, помочь самому, направить к комиссии или вежливо отказать. В расследовании сначала проверяет источники, затем делает вывод.</p>
+    <p>В финальном квизе выберите один ответ на каждый из пяти вопросов. Паспорт класса покажет результат, пройденную главу и открытые карточки. Для просмотра источника откройте карточку в коллекции.</p>
+    <h2>Обратная связь</h2>
+    <p>Предложите оценить интерес и понятность от 1 до 5 и ответить: что запомнилось, что было непонятно и что стоит улучшить. Сравнивайте тесты только по общим результатам, без фамилий.</p>
+    <p class="note">Материалы и формулировки ожидают юридической вычитки руководителем перед применением. Фактическую апробацию и ее результаты оформляет проводящая организация.</p>
+  </section>
+</main>
+</body>
+</html>
